@@ -1,0 +1,21 @@
+name: SMPdzialki
+version: 1.0.0
+main: pl.twojanazwa.smpdzialki.SMPdzialki
+api-version: '1.21.11'
+author: TwojNick
+description: Plugin do zarządzania działkami na serwerze SMP
+
+commands:
+  dzialka:
+    description: Glowna komenda zarzadzania dzialkami
+    usage: /dzialka
+    aliases: [d, plot]
+
+permissions:
+  smpdzialki.admin:
+    description: Uprawnienia administratora pluginu
+    default: op
+
+  smpdzialki.use:
+    description: Pozwala korzystac z systemu dzialek
+    default: true
